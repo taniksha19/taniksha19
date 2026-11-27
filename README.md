@@ -6,9 +6,9 @@
 - 💼 Most recently a **Data Science Co-op at Bevi**, where I shipped the first knowledge-retrieval agent (Google ADK + Gemini + Vertex AI Search) and a Snowflake Cortex pipeline that cut a 10-minute repair-history lookup to 10 seconds
 - 🔭 Currently building a RAG research agent over SEC filings, with measured evals and prompt-injection defenses
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-taniksha--portfolio-6E40C9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://taniksha-portfolio.onrender.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Taniksha_Datar-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/taniksha-datar)
-[![Email](https://img.shields.io/badge/Email-datar.t@northeastern.edu-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:datar.t@northeastern.edu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-taniksha--portfolio-6E40C9?style=for-the-badge&logo=googlechrome&logoColor=white&cacheSeconds=86400)](https://taniksha-portfolio.onrender.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Taniksha_Datar-0A66C2?style=for-the-badge&cacheSeconds=86400)](https://www.linkedin.com/in/taniksha-datar)
+[![Email](https://img.shields.io/badge/Email-datar.t@northeastern.edu-EA4335?style=for-the-badge&logo=gmail&logoColor=white&cacheSeconds=86400)](mailto:datar.t@northeastern.edu)
 
 > 💬 My portfolio has an **"Ask my agent"** section. Ask it about my work, or paste a job description for a cited fit check.
 
