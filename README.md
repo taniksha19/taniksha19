@@ -4,7 +4,8 @@
 
 - 🎓 M.S. Computer Science at **Northeastern University**, Boston (graduating Dec 2026)
 - 💼 Most recently a **Data Science Co-op at Bevi**, where I shipped the first knowledge-retrieval agent (Google ADK + Gemini + Vertex AI Search) and a Snowflake Cortex pipeline that cut a 10-minute repair-history lookup to 10 seconds
-- 🔭 Currently building a RAG research agent over SEC filings, with measured evals and prompt-injection defenses
+- 🔭 Currently building agentic systems that hold up at scale: reliable, observable, and measured with real evals
+- 🛡️ Especially interested in LLM security: prompt injection, red-teaming, and guardrails for agents that use tools
 
 [![Portfolio](assets/portfolio.svg)](https://taniksha-portfolio.onrender.com)
 [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/taniksha-datar)
